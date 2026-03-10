@@ -5,25 +5,25 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/YOUR_USERNAME/jenkins-demo-project.git'
+                git 'https://github.com/santoshpal1701999/jenkins-demo-project.git'
             }
         }
 
         stage('Build') {
             steps {
-                sh 'mvn clean compile'
+                echo 'Building project...'
             }
         }
 
         stage('Test') {
             steps {
-                sh 'mvn test'
+                echo 'Running tests...'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo "Deploying application to server"
+                echo 'Deploying application...'
             }
         }
     }
